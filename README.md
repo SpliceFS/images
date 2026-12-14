@@ -5,7 +5,7 @@
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/SpliceFS/images/badge)](https://scorecard.dev/viewer/?uri=github.com/SpliceFS/images)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-Ready-made container images for the builds, checks and tests of [SpliceFS](https://splicefs.org).
+Ready-made container images for the builds, checks and tests of [SpliceFS](https://bluerival.com/oss/splicefs).
 
 The builds, checks and tests of the SpliceFS repositories run inside containers. Until now
 each run started a stock image and installed the tools it needs into it: QEMU, a service
