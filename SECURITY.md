@@ -2,8 +2,15 @@
 
 This repository holds the definitions of the container images that the SpliceFS tests run
 in, and the workflow that builds and publishes them to `ghcr.io/splicefs`. The images are
-test tools. They are not meant to run SpliceFS for anyone. Problems here are still treated as
-urgent, because a published image runs inside the test jobs of the other repositories.
+test tools. They are not meant to run SpliceFS for anyone. A published image runs inside the test jobs
+of the other repositories.
+
+## Use at your own risk
+
+- Version 0 of any SpliceFS software is strictly for non-production use. You use it at your own
+  risk.
+- You also use our production software, version 1 and newer, at your own risk. None of our software
+  has a warranty.
 
 ## Reporting a vulnerability
 
@@ -12,8 +19,9 @@ Do not open a public issue for a security problem.
 Report it privately through GitHub: open the repository's **Security** tab and choose
 **Report a vulnerability**. Include what you ran, on which system, and what happened.
 
-You can expect an acknowledgement within five working days. Once a fix is published, the
-advisory is published and the reporter is credited unless they ask not to be.
+We read every report. There is no service level (SLA) for version 0: we do not promise when a
+report is answered or when a problem is fixed. If we publish an advisory, it credits the
+reporter, unless they ask not to be named.
 
 ## Scope
 
